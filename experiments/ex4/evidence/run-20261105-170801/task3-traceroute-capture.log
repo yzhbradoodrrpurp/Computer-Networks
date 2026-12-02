@@ -1,0 +1,4 @@
+Capturing on 'Wi-Fi: en0'
+File: /Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex4/evidence/run-20261105-170801/task3-traceroute.pcapng
+Packets: 3 Packets: 4 Packets: 5 Packets: 6 Packets: 7 Packets: 16 Packets: 19 Packets captured: 19
+Packets received/dropped on interface 'Wi-Fi: en0': 19/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

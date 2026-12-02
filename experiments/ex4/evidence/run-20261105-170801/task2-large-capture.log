@@ -1,0 +1,4 @@
+Capturing on 'Wi-Fi: en0'
+File: /Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex4/evidence/run-20261105-170801/task2-large.pcapng
+Packets: 4 Packets: 8 Packets: 12 Packets: 16 Packets: 18 Packets: 22 Packets captured: 22
+Packets received/dropped on interface 'Wi-Fi: en0': 22/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

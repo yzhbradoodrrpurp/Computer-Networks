@@ -1,0 +1,11 @@
+$ /sbin/ping -n -c 5 -s 32 -m 4 -W 1000 202.115.32.43
+PING 202.115.32.43 (202.115.32.43): 32 data bytes
+40 bytes from 202.115.32.43: icmp_seq=0 ttl=61 time=4.661 ms
+40 bytes from 202.115.32.43: icmp_seq=1 ttl=61 time=5.151 ms
+40 bytes from 202.115.32.43: icmp_seq=2 ttl=61 time=83.845 ms
+40 bytes from 202.115.32.43: icmp_seq=3 ttl=61 time=6.406 ms
+40 bytes from 202.115.32.43: icmp_seq=4 ttl=61 time=6.897 ms
+
+--- 202.115.32.43 ping statistics ---
+5 packets transmitted, 5 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 4.661/21.392/83.845/31.237 ms

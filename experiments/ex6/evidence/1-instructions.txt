@@ -1,0 +1,63 @@
+Window: "PT Activity", App: Cisco Packet Tracer.
+0 standard window PT Activity, Secondary Actions: Raise
+	1 container ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject, Secondary Actions: Raise
+		2 heading Exercise 1 - Configure IP Addresses on Three PCs, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+			3 text Value: Exercise 1 - Configure IP Addresses on Three PCs, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject
+		4 text ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject, Value: The three routers and three switches are already configured and RIP is running between the routers, so all three LANs are reachable. Do NOT change any router or switch. Configure only the IP address, subnet mask and default gateway on the three PCs according to the table below.
+		5 table PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+			6 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				7 cell Device, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					8 text Value: Device, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				9 cell IP Address, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				10 cell Subnet Mask, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					11 text Value: Subnet Mask, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				12 cell Default Gateway, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					13 text Value: Default Gateway, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+			14 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				15 cell LAXpc, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					16 text Value: LAXpc, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				17 cell 192.168.1.2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					18 text Value: 192.168.1.2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				19 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					20 text Value: 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				21 cell 192.168.1.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					22 text Value: 192.168.1.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+			23 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				24 cell PHXpc, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					25 text Value: PHXpc, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				26 cell 192.168.2.2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					27 text Value: 192.168.2.2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				28 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					29 text Value: 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				30 cell 192.168.2.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+			31 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				32 cell ATLpc, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					33 text Value: ATLpc, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				34 cell 192.168.3.2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					35 text Value: 192.168.3.2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				36 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				37 cell 192.168.3.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					38 text Value: 192.168.3.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+	39 text Value: Completion: 0%, ID: PtApp.CBaseInstructionDialog.progressLbl, Secondary Actions: Raise
+	40 checkbox Keep Instructions on top, Description: Always on Top, Value: 0, ID: PtApp.CBaseInstructionDialog.topCB, Secondary Actions: Raise
+	41 checkbox Dock instructions to the left, Description: Dock to the left, Value: 0, ID: PtApp.CBaseInstructionDialog.dockCB, Secondary Actions: Raise
+	42 button Check Results, ID: PtApp.CBaseInstructionDialog.checkAnswerBtn, Secondary Actions: Raise
+	43 button Previous Page, ID: PtApp.CBaseInstructionDialog.prevBtn, Secondary Actions: Raise
+	44 text field (settable) Page, Value: 1/1, ID: PtApp.CBaseInstructionDialog.pageNum, Secondary Actions: Raise
+	45 button Next Page, ID: PtApp.CBaseInstructionDialog.nextBtn, Secondary Actions: Raise
+	46 close button
+	47 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	48 minimize button
+	49 text PT Activity
+50 menu bar
+	51 Cisco Packet Tracer
+	52 File
+	53 Edit
+	54 Options
+	55 View
+	56 Tools
+	57 Extensions
+	58 Window
+	59 Help
+
+The focused UI element is 0 standard window PT Activity, Secondary Actions: Raise

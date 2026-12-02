@@ -1,0 +1,97 @@
+Window: "PT Activity: 00:00:01", App: Cisco Packet Tracer.
+0 standard window PT Activity: 00:00:01, Secondary Actions: Raise
+	1 container ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject, Secondary Actions: Raise
+		2 heading 实验6 · 题2 配置主机与路由器以太网接口, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+			3 text Value: 实验6 · 题2 配置主机与路由器以太网接口, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject
+		4 text Value: 配置表3中的三台 PC 与三台路由器。为 R1、R2、R3 的 Fa0/0 设置静态 IPv4 地址和掩码，并启用该接口。保留原拓扑，不配置串口地址或路由。, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject
+		5 table 表3 主机与路由器 IPv4 参数, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+			6 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				7 cell 设备, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+					8 text Value: 设备, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject.QObject
+				9 cell 接口, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+					10 text Value: 接口, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject.QObject
+				11 cell IPv4 地址, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+					12 text Value: IPv4 地址, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject.QObject
+				13 cell 子网掩码, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+					14 text Value: 子网掩码, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject.QObject
+				15 cell 默认网关, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+					16 text Value: 默认网关, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject.QObject
+			17 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				18 cell PC1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					19 text Value: PC1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				20 cell NIC, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					21 text Value: NIC, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				22 cell 172.16.3.10, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					23 text Value: 172.16.3.10, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				24 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					25 text Value: 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				26 cell 172.16.3.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					27 text Value: 172.16.3.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+			28 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				29 cell PC2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					30 text Value: PC2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				31 cell NIC, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					32 text Value: NIC, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				33 cell 172.16.1.10, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					34 text Value: 172.16.1.10, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				35 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					36 text Value: 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				37 cell 172.16.1.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					38 text Value: 172.16.1.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+			39 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				40 cell PC3, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					41 text Value: PC3, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				42 cell NIC, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					43 text Value: NIC, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				44 cell 192.168.2.10, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					45 text Value: 192.168.2.10, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				46 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					47 text Value: 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				48 cell 192.168.2.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					49 text Value: 192.168.2.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+			50 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				51 cell R1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					52 text Value: R1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				53 cell Fa0/0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					54 text Value: Fa0/0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				55 cell 172.16.3.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					56 text Value: 172.16.3.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				57 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					58 text Value: 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+				59 cell —, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+					60 text Value: —, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject.QObject
+			61 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				62 cell R2, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				63 cell Fa0/0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				64 cell 172.16.1.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				65 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				66 cell —, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+			67 row PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject
+				68 cell R3, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				69 cell Fa0/0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				70 cell 192.168.2.1, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				71 cell 255.255.255.0, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+				72 cell —, ID: PtApp.CBaseInstructionDialog.m_stackedWidget.page.InstructionWebView.QObject.QObject.QObject.QObject
+	73 text Value: Time Elapsed: 00:00:01 Completion: 0%, ID: PtApp.CBaseInstructionDialog.timeLbl, Secondary Actions: Raise
+	74 checkbox Keep Instructions on top, Description: Always on Top, Value: 0, ID: PtApp.CBaseInstructionDialog.topCB, Secondary Actions: Raise
+	75 checkbox Dock instructions to the left, Description: Dock to the left, Value: 0, ID: PtApp.CBaseInstructionDialog.dockCB, Secondary Actions: Raise
+	76 button Check Results, ID: PtApp.CBaseInstructionDialog.checkAnswerBtn, Secondary Actions: Raise
+	77 button Previous Page, ID: PtApp.CBaseInstructionDialog.prevBtn, Secondary Actions: Raise
+	78 text field (settable) Page, Value: 1/1, ID: PtApp.CBaseInstructionDialog.pageNum, Secondary Actions: Raise
+	79 button Next Page, ID: PtApp.CBaseInstructionDialog.nextBtn, Secondary Actions: Raise
+	80 close button
+	81 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	82 minimize button
+	83 text PT Activity: 00:00:01
+84 menu bar
+	85 Cisco Packet Tracer
+	86 File
+	87 Edit
+	88 Options
+	89 View
+	90 Tools
+	91 Extensions
+	92 Window
+	93 Help
+
+The focused UI element is 0 standard window PT Activity: 00:00:01, Secondary Actions: Raise

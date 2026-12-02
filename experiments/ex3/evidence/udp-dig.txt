@@ -1,0 +1,22 @@
+
+; <<>> DiG 9.10.6 <<>> @223.5.5.5 www.baidu.com A +tries=1 +time=4
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 51527
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;www.baidu.com.			IN	A
+
+;; ANSWER SECTION:
+www.baidu.com.		1155	IN	CNAME	www.a.shifen.com.
+www.a.shifen.com.	52	IN	A	183.2.172.177
+
+;; Query time: 25 msec
+;; SERVER: 223.5.5.5#53(223.5.5.5)
+;; WHEN: Thu Oct 29 12:48:32 CST 2026
+;; MSG SIZE  rcvd: 88
+

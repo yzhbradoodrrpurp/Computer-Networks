@@ -1,0 +1,84 @@
++ /usr/sbin/ipconfig getpacket en0
+op = BOOTREPLY
+htype = 1
+flags = 0x0
+hlen = 6
+hops = 0
+xid = 0xda91aae5
+secs = 0
+ciaddr = 172.20.10.3
+yiaddr = 172.20.10.3
+siaddr = 172.20.10.1
+giaddr = 0.0.0.0
+chaddr = 8a:28:5f:d3:1f:cd
+sname = LiamtekiiPhone
+file = 
+options:
+Options count is 7
+dhcp_message_type (uint8): ACK 0x5
+server_identifier (ip): 172.20.10.1
+lease_time (uint32): 0xe10
+subnet_mask (ip): 255.255.255.240
+router (ip_mult): {172.20.10.1}
+domain_name_server (ip_mult): {172.20.10.1}
+end (none): 
++ capture=2195
++ sleep 2
++ /Applications/Wireshark.app/Contents/MacOS/dumpcap -q -i en0 -f 'udp and (port 67 or port 68)' -a duration:38 -w '/Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex7/evidence/B1-20261129-200042/dhcp.pcapng'
+Capturing on 'Wi-Fi: en0'
+File: /Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex7/evidence/B1-20261129-200042/dhcp.pcapng
++ kill -0 2195
++ restore=1
++ /usr/sbin/ipconfig set en0 NONE
++ sleep 2
++ /usr/sbin/ipconfig set en0 DHCP
++ (( attempt=0 ))
++ (( attempt<25 ))
++ /usr/sbin/ipconfig getifaddr en0
++ sleep 1
++ (( attempt++ ))
++ (( attempt<25 ))
++ /usr/sbin/ipconfig getifaddr en0
+172.20.10.3
++ /usr/sbin/ipconfig getpacket en0
+op = BOOTREPLY
+htype = 1
+flags = 0x0
+hlen = 6
+hops = 0
+xid = 0x755efd39
+secs = 0
+ciaddr = 0.0.0.0
+yiaddr = 172.20.10.3
+siaddr = 172.20.10.1
+giaddr = 0.0.0.0
+chaddr = 8a:28:5f:d3:1f:cd
+sname = LiamtekiiPhone
+file = 
+options:
+Options count is 7
+dhcp_message_type (uint8): ACK 0x5
+server_identifier (ip): 172.20.10.1
+lease_time (uint32): 0xe10
+subnet_mask (ip): 255.255.255.240
+router (ip_mult): {172.20.10.1}
+domain_name_server (ip_mult): {172.20.10.1}
+end (none): 
++ restore=0
++ break
++ /sbin/ifconfig en0
++ awk '/inet / {print}'
+	inet 172.20.10.3 netmask 0xfffffff0 broadcast 172.20.10.15
++ /sbin/route -n get default
++ awk '/gateway:|interface:/ {print}'
+    gateway: 172.20.10.1
+  interface: en0
++ /usr/sbin/scutil --dns
++ awk '/nameserver\[/ {print}'
++ sort -u
+  nameserver[0] : fe80::dc45:b8ff:fe94:8b64%en0
++ wait 2195
+Packets captured: 5
+Packets received/dropped on interface 'Wi-Fi: en0': 5/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)
++ set +x
+B1 抓包完成：/Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex7/evidence/B1-20261129-200042

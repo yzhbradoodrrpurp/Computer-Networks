@@ -1,0 +1,252 @@
+Window: "LAXpc", App: Cisco Packet Tracer.
+0 standard window LAXpc, Secondary Actions: Raise
+	1 container PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_stackedwidget
+		2 text Description: Command Prompt , ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_stackedwidget.m_DeskTopTab.scrollArea.qt_scrollarea_viewport.desktopScrollAreaWidgetContents.CDesktopApplet.CWorkstationCommandPromptBase.m_titleBar.m_titleLabel
+		3 button close, Secondary Actions: Raise, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_stackedwidget.m_DeskTopTab.scrollArea.qt_scrollarea_viewport.desktopScrollAreaWidgetContents.CDesktopApplet.CWorkstationCommandPromptBase.m_titleBar.m_closeButton
+		4 text entry area (settable) Command+F6 to exit CLI focus., Secondary Actions: Raise, Value: 
+Cisco Packet Tracer PC Command Line 1.0
+C:\>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Request timed out.
+Reply from 192.168.2.2: bytes=32 time=58ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=42ms TTL=126
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 58ms, Average = 33ms
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Reply from 192.168.2.2: bytes=32 time=68ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=26ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 68ms, Average = 24ms
+
+C:\>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+
+Reply from 192.168.1.1: bytes=32 time=1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 1ms, Average = 0ms
+
+C:\>ipconfig /all
+
+Bluetooth Connection:(default port)
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.D320.D9D1
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 0.0.0.0
+   DHCPv6 IAID.....................: 
+   DHCPv6 Client DUID..............: 00-01-00-01-86-E2-22-CA-00-D0-BC-24-A9-86
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+FastEthernet0 Connection:
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.BC24.A986
+   Link-local IPv6 Address.........: FE80::2D0:BCFF:FE24:A986
+
+C:\>ing 192.168.2.2
+Invalid Command.
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Reply from 192.168.2.2: bytes=32 time=62ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=15ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=42ms TTL=126
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 62ms, Average = 30ms
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\>, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_stackedwidget.m_DeskTopTab.scrollArea.qt_scrollarea_viewport.desktopScrollAreaWidgetContents.CDesktopApplet.CWorkstationCommandPromptBase.CCommandLine
+			5 scroll bar (settable) Value: 229, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_stackedwidget.m_DeskTopTab.scrollArea.qt_scrollarea_viewport.desktopScrollAreaWidgetContents.CDesktopApplet.CWorkstationCommandPromptBase.CCommandLine.qt_scrollarea_vcontainer.QScrollBar
+	6 tab group Desktop, Secondary Actions: Raise, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_tabbar
+		7 tab Physical, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_tabbar
+		8 tab Config, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_tabbar
+		9 tab Desktop, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_tabbar
+		10 tab Programming, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_tabbar
+		11 tab Attributes, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_tabbar
+	12 checkbox Top, Value: 0, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.topCB, Secondary Actions: Raise
+	13 close button
+	14 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	15 minimize button
+	16 text LAXpc
+17 menu bar
+	18 Cisco Packet Tracer
+	19 File
+	20 Edit
+	21 Options
+	22 View
+	23 Tools
+	24 Extensions
+	25 Window
+	26 Help
+
+The focused UI element is 4 text entry area (settable) Command+F6 to exit CLI focus., Secondary Actions: Raise, Value: 
+Cisco Packet Tracer PC Command Line 1.0
+C:\>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Request timed out.
+Reply from 192.168.2.2: bytes=32 time=58ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=42ms TTL=126
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 58ms, Average = 33ms
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Reply from 192.168.2.2: bytes=32 time=68ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=26ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 68ms, Average = 24ms
+
+C:\>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+
+Reply from 192.168.1.1: bytes=32 time=1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+Reply from 192.168.1.1: bytes=32 time<1ms TTL=255
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 1ms, Average = 0ms
+
+C:\>ipconfig /all
+
+Bluetooth Connection:(default port)
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.D320.D9D1
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 0.0.0.0
+   DHCPv6 IAID.....................: 
+   DHCPv6 Client DUID..............: 00-01-00-01-86-E2-22-CA-00-D0-BC-24-A9-86
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+FastEthernet0 Connection:
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.BC24.A986
+   Link-local IPv6 Address.........: FE80::2D0:BCFF:FE24:A986
+
+C:\>ing 192.168.2.2
+Invalid Command.
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Reply from 192.168.2.2: bytes=32 time=62ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=1ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=15ms TTL=126
+Reply from 192.168.2.2: bytes=32 time=42ms TTL=126
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 62ms, Average = 30ms
+
+C:\>ping 192.168.2.2
+
+Pinging 192.168.2.2 with 32 bytes of data:
+
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.2.2:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\>, ID: PtApp.CBaseDeviceWidgetClass.mainScrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_5.c_physicalTab.qt_tabwidget_stackedwidget.m_DeskTopTab.scrollArea.qt_scrollarea_viewport.desktopScrollAreaWidgetContents.CDesktopApplet.CWorkstationCommandPromptBase.CCommandLine

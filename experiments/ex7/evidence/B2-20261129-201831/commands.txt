@@ -1,0 +1,62 @@
+续租前的 en0 租约
+2026-11-29 20:18:31 +0800
+10.134.214.202
+op = BOOTREPLY
+htype = 1
+flags = 0x0
+hlen = 6
+hops = 0
+xid = 0x755efd3b
+secs = 0
+ciaddr = 0.0.0.0
+yiaddr = 10.134.214.202
+siaddr = 0.0.0.0
+giaddr = 0.0.0.0
+chaddr = c2:39:5a:fb:40:6f
+sname = 
+file = 
+options:
+Options count is 9
+dhcp_message_type (uint8): ACK 0x5
+subnet_mask (ip): 255.255.224.0
+router (ip_mult): {10.134.223.254}
+domain_name_server (ip_mult): {202.115.39.9, 202.115.39.6}
+lease_time (uint32): 0x7080
+server_identifier (ip): 10.134.223.254
+renewal_t1_time_value (uint32): 0x3840
+rebinding_t2_time_value (uint32): 0x6270
+end (none): 
+Capturing on 'Wi-Fi: en0'
+File: /Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex7/evidence/B2-20261129-201831/dhcp.pcapng
+现在点击 系统设置 → Wi-Fi → 详细信息 → TCP/IP → 续租 DHCP 租约。请保持 Wi-Fi 连接。
+Packets captured: 6
+Packets received/dropped on interface 'Wi-Fi: en0': 6/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)
+续租后的 en0 租约
+2026-11-29 20:19:31 +0800
+10.134.214.202
+op = BOOTREPLY
+htype = 1
+flags = 0x0
+hlen = 6
+hops = 0
+xid = 0x755efd3e
+secs = 0
+ciaddr = 0.0.0.0
+yiaddr = 10.134.214.202
+siaddr = 0.0.0.0
+giaddr = 0.0.0.0
+chaddr = c2:39:5a:fb:40:6f
+sname = 
+file = 
+options:
+Options count is 9
+dhcp_message_type (uint8): ACK 0x5
+subnet_mask (ip): 255.255.224.0
+router (ip_mult): {10.134.223.254}
+domain_name_server (ip_mult): {202.115.39.9, 202.115.39.6}
+lease_time (uint32): 0x7080
+server_identifier (ip): 10.134.223.254
+renewal_t1_time_value (uint32): 0x3840
+rebinding_t2_time_value (uint32): 0x6270
+end (none): 
+B2 抓包完成：/Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex7/evidence/B2-20261129-201831

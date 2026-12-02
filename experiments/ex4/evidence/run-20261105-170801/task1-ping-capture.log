@@ -1,0 +1,4 @@
+Capturing on 'Wi-Fi: en0'
+File: /Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex4/evidence/run-20261105-170801/task1-ping.pcapng
+Packets: 2 Packets: 4 Packets: 6 Packets: 7 Packets: 9 Packets: 11 Packets: 13 Packets: 15 Packets captured: 15
+Packets received/dropped on interface 'Wi-Fi: en0': 15/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

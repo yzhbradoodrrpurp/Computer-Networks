@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Thu, 29 Oct 2026 04:56:44 GMT
+Server: Apache/2.4.62 (AlmaLinux) OpenSSL/3.5.8 mod_fcgid/2.3.9 mod_perl/2.0.12 Perl/v5.32.1
+Last-Modified: Sat, 06 Feb 2021 18:23:47 GMT
+ETag: "1a2-5baaf09abd7a9"
+Accept-Ranges: bytes
+Content-Length: 418
+Content-Type: text/html; charset=UTF-8
+

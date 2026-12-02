@@ -1,0 +1,75 @@
+2026-11-05 17:08:01 +0800
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+   route to: 202.115.32.43
+destination: default
+       mask: default
+    gateway: 10.135.127.254
+  interface: en0
+      flags: <UP,GATEWAY,DONE,STATIC,PRCLONING,GLOBAL>
+ recvpipe  sendpipe  ssthresh  rtt,msec    rttvar  hopcount      mtu     expire
+       0         0         0         0         0         0      1500         0 
+en0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>
+	ether d2:da:e0:93:72:74
+	inet6 fe80::8d2:7341:c0f1:2e28%en0 prefixlen 64 secured scopeid 0xd 
+	inet 10.135.126.152 netmask 0xfffff800 broadcast 10.135.127.255
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+
+; <<>> DiG 9.10.6 <<>> cs.scu.edu.cn A
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 8283
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 5
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;cs.scu.edu.cn.			IN	A
+
+;; ANSWER SECTION:
+cs.scu.edu.cn.		349	IN	A	202.115.32.43
+
+;; AUTHORITY SECTION:
+scu.edu.cn.		150783	IN	NS	secdns.scu.edu.cn.
+scu.edu.cn.		150783	IN	NS	dart.scu.edu.cn.
+
+;; ADDITIONAL SECTION:
+dart.scu.edu.cn.	475	IN	A	202.115.32.39
+dart.scu.edu.cn.	297	IN	AAAA	2001:250:2003::39
+secdns.scu.edu.cn.	273	IN	A	202.115.32.36
+secdns.scu.edu.cn.	297	IN	AAAA	2001:250:2003::36
+
+;; Query time: 28 msec
+;; SERVER: 202.115.39.9#53(202.115.39.9)
+;; WHEN: Thu Nov 05 17:08:01 CST 2026
+;; MSG SIZE  rcvd: 186
+
+Dumpcap (Wireshark) 4.6.9 (v4.6.9-0-g2d548b197c75).
+
+Copyright 1998-2026 Gerald Combs <gerald@wireshark.org> and contributors.
+Licensed under the terms of the GNU General Public License (version 2 or later).
+This is free software; see the file named COPYING in the distribution. There is
+NO WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Compile-time info:
+ Bit width: 64-bit
+  Compiler: Clang 17.0.0 (clang-1700.0.13.5)
+      GLib: 2.88.0
+ With:
+  +libpcap
+ Without:
+  -POSIX capabilities
+
+Runtime info:
+      OS: macOS 27.0.1, build 26A434 (Darwin 27.0.0)
+     CPU: Apple M2
+  Memory: 8192 MB of physical memory
+    GLib: 2.88.0
+  Locale: LC_TYPE=C
+ Plugins: supported, 0 loaded
+ With:
+  +libpcap 1.10.1

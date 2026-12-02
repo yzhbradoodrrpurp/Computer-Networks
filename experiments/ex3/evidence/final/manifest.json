@@ -1,0 +1,18 @@
+{
+  "/Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex3/evidence/browser-20261029-131227.pcapng": {
+    "bytes": 207808,
+    "sha256": "961d896a5cfb09573ffd6326d8658c65691117a9db67b2e810bbc66ffcf65fb9"
+  },
+  "experiments/ex3/evidence/ex3-20261029-124658.pcapng": {
+    "bytes": 245340,
+    "sha256": "25016ae045e431595d691a10c2e0ff72b587ccef7316abd86e7a118a74ecf13f"
+  },
+  "/Users/yzhbradoodrrpurp/Desktop/Computer Networks/experiments/ex3/evidence/final/ex3-analysis.pcapng": {
+    "bytes": 171340,
+    "sha256": "f7412ca3c8f648e7091e04b2cdcd1244f42699f0ee8242b1f208114dc9ceb885"
+  },
+  "experiments/ex3/files/alice.txt": {
+    "bytes": 152138,
+    "sha256": "d67c718cc4c14a864a5ffd9bc5555a2c0d74c54071f085e27f53b1bf84bc3d94"
+  }
+}

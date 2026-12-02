@@ -1,0 +1,734 @@
+Frame 3: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:02.821656000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:02.821656000 UTC
+    Epoch Arrival Time: 1793869682.821656000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 353.312000 milliseconds]
+    [Time since reference or first frame: 355.515000 milliseconds]
+    Frame Number: 3
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: d2:da:e0:93:72:74 (d2:da:e0:93:72:74), Dst: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+    Destination: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 10.135.126.152, Dst: 202.115.32.43
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x0777 (1911)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: ICMP (1)
+    Header Checksum: 0xff8c [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0xff8c]
+    Source Address: 10.135.126.152
+    Destination Address: 202.115.32.43
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) request (8)
+    Code: 0
+    Checksum: 0xc921 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 0 (0x0000)
+    Sequence Number (LE): 0 (0x0000)
+    [Response frame: 4]
+    ICMP Data: 6aec4772000c896708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:02.821607000 CST
+        [Timestamp from icmp data (relative): 49.000 microseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  74 08 aa 99 5c 16 d2 da e0 93 72 74 08 00 45 00   t...\.....rt..E.
+0010  00 3c 07 77 00 00 40 01 ff 8c 0a 87 7e 98 ca 73   .<.w..@.....~..s
+0020  20 2b 08 00 c9 21 0e 1b 00 00 6a ec 47 72 00 0c    +...!....j.Gr..
+0030  89 67 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   .g..............
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 4: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:02.825077000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:02.825077000 UTC
+    Epoch Arrival Time: 1793869682.825077000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 3.421000 milliseconds]
+    [Time delta from previous displayed frame: 3.421000 milliseconds]
+    [Time since reference or first frame: 358.936000 milliseconds]
+    Frame Number: 4
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16), Dst: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+    Destination: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 202.115.32.43, Dst: 10.135.126.152
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+        1100 00.. = Differentiated Services Codepoint: Class Selector 6 (48)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x02df (735)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 61
+    Protocol: ICMP (1)
+    Header Checksum: 0x0665 [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0x0665]
+    Source Address: 202.115.32.43
+    Destination Address: 10.135.126.152
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) reply (0)
+    Code: 0
+    Checksum: 0xd121 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 0 (0x0000)
+    Sequence Number (LE): 0 (0x0000)
+    [Request frame: 3]
+    [Response time: 3.421 ms]
+    ICMP Data: 6aec4772000c896708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:02.821607000 CST
+        [Timestamp from icmp data (relative): 3.470000 milliseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  d2 da e0 93 72 74 74 08 aa 99 5c 16 08 00 45 c0   ....rtt...\...E.
+0010  00 3c 02 df 00 00 3d 01 06 65 ca 73 20 2b 0a 87   .<....=..e.s +..
+0020  7e 98 00 00 d1 21 0e 1b 00 00 6a ec 47 72 00 0c   ~....!....j.Gr..
+0030  89 67 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   .g..............
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 8: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:03.826861000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:03.826861000 UTC
+    Epoch Arrival Time: 1793869683.826861000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 501.410000 milliseconds]
+    [Time delta from previous displayed frame: 1.001784000 seconds]
+    [Time since reference or first frame: 1.360720000 seconds]
+    Frame Number: 8
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: d2:da:e0:93:72:74 (d2:da:e0:93:72:74), Dst: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+    Destination: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 10.135.126.152, Dst: 202.115.32.43
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x60c2 (24770)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: ICMP (1)
+    Header Checksum: 0xa641 [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0xa641]
+    Source Address: 10.135.126.152
+    Destination Address: 202.115.32.43
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) request (8)
+    Code: 0
+    Checksum: 0xb537 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 1 (0x0001)
+    Sequence Number (LE): 256 (0x0100)
+    [Response frame: 9]
+    ICMP Data: 6aec4773000c9d4f08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:03.826703000 CST
+        [Timestamp from icmp data (relative): 158.000 microseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  74 08 aa 99 5c 16 d2 da e0 93 72 74 08 00 45 00   t...\.....rt..E.
+0010  00 3c 60 c2 00 00 40 01 a6 41 0a 87 7e 98 ca 73   .<`...@..A..~..s
+0020  20 2b 08 00 b5 37 0e 1b 00 01 6a ec 47 73 00 0c    +...7....j.Gs..
+0030  9d 4f 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   .O..............
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 9: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:03.831027000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:03.831027000 UTC
+    Epoch Arrival Time: 1793869683.831027000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 4.166000 milliseconds]
+    [Time delta from previous displayed frame: 4.166000 milliseconds]
+    [Time since reference or first frame: 1.364886000 seconds]
+    Frame Number: 9
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16), Dst: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+    Destination: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 202.115.32.43, Dst: 10.135.126.152
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+        1100 00.. = Differentiated Services Codepoint: Class Selector 6 (48)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x030c (780)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 61
+    Protocol: ICMP (1)
+    Header Checksum: 0x0638 [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0x0638]
+    Source Address: 202.115.32.43
+    Destination Address: 10.135.126.152
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) reply (0)
+    Code: 0
+    Checksum: 0xbd37 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 1 (0x0001)
+    Sequence Number (LE): 256 (0x0100)
+    [Request frame: 8]
+    [Response time: 4.166 ms]
+    ICMP Data: 6aec4773000c9d4f08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:03.826703000 CST
+        [Timestamp from icmp data (relative): 4.324000 milliseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  d2 da e0 93 72 74 74 08 aa 99 5c 16 08 00 45 c0   ....rtt...\...E.
+0010  00 3c 03 0c 00 00 3d 01 06 38 ca 73 20 2b 0a 87   .<....=..8.s +..
+0020  7e 98 00 00 bd 37 0e 1b 00 01 6a ec 47 73 00 0c   ~....7....j.Gs..
+0030  9d 4f 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   .O..............
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 10: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:04.832087000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:04.832087000 UTC
+    Epoch Arrival Time: 1793869684.832087000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 1.001060000 seconds]
+    [Time delta from previous displayed frame: 1.001060000 seconds]
+    [Time since reference or first frame: 2.365946000 seconds]
+    Frame Number: 10
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: d2:da:e0:93:72:74 (d2:da:e0:93:72:74), Dst: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+    Destination: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 10.135.126.152, Dst: 202.115.32.43
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x7bff (31743)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: ICMP (1)
+    Header Checksum: 0x8b04 [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0x8b04]
+    Source Address: 10.135.126.152
+    Destination Address: 202.115.32.43
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) request (8)
+    Code: 0
+    Checksum: 0xa0be [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 2 (0x0002)
+    Sequence Number (LE): 512 (0x0200)
+    [Response frame: 11]
+    ICMP Data: 6aec4774000cb1c608090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:04.831942000 CST
+        [Timestamp from icmp data (relative): 145.000 microseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  74 08 aa 99 5c 16 d2 da e0 93 72 74 08 00 45 00   t...\.....rt..E.
+0010  00 3c 7b ff 00 00 40 01 8b 04 0a 87 7e 98 ca 73   .<{...@.....~..s
+0020  20 2b 08 00 a0 be 0e 1b 00 02 6a ec 47 74 00 0c    +........j.Gt..
+0030  b1 c6 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   ................
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 11: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:04.835732000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:04.835732000 UTC
+    Epoch Arrival Time: 1793869684.835732000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 3.645000 milliseconds]
+    [Time delta from previous displayed frame: 3.645000 milliseconds]
+    [Time since reference or first frame: 2.369591000 seconds]
+    Frame Number: 11
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16), Dst: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+    Destination: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 202.115.32.43, Dst: 10.135.126.152
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+        1100 00.. = Differentiated Services Codepoint: Class Selector 6 (48)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x0386 (902)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 61
+    Protocol: ICMP (1)
+    Header Checksum: 0x05be [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0x05be]
+    Source Address: 202.115.32.43
+    Destination Address: 10.135.126.152
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) reply (0)
+    Code: 0
+    Checksum: 0xa8be [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 2 (0x0002)
+    Sequence Number (LE): 512 (0x0200)
+    [Request frame: 10]
+    [Response time: 3.645 ms]
+    ICMP Data: 6aec4774000cb1c608090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:04.831942000 CST
+        [Timestamp from icmp data (relative): 3.790000 milliseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  d2 da e0 93 72 74 74 08 aa 99 5c 16 08 00 45 c0   ....rtt...\...E.
+0010  00 3c 03 86 00 00 3d 01 05 be ca 73 20 2b 0a 87   .<....=....s +..
+0020  7e 98 00 00 a8 be 0e 1b 00 02 6a ec 47 74 00 0c   ~.........j.Gt..
+0030  b1 c6 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   ................
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 12: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:05.837015000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:05.837015000 UTC
+    Epoch Arrival Time: 1793869685.837015000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 1.001283000 seconds]
+    [Time delta from previous displayed frame: 1.001283000 seconds]
+    [Time since reference or first frame: 3.370874000 seconds]
+    Frame Number: 12
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: d2:da:e0:93:72:74 (d2:da:e0:93:72:74), Dst: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+    Destination: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 10.135.126.152, Dst: 202.115.32.43
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x3c7f (15487)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: ICMP (1)
+    Header Checksum: 0xca84 [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0xca84]
+    Source Address: 10.135.126.152
+    Destination Address: 202.115.32.43
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) request (8)
+    Code: 0
+    Checksum: 0x8d13 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 3 (0x0003)
+    Sequence Number (LE): 768 (0x0300)
+    [Response frame: 13]
+    ICMP Data: 6aec4775000cc56f08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:05.836975000 CST
+        [Timestamp from icmp data (relative): 40.000 microseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  74 08 aa 99 5c 16 d2 da e0 93 72 74 08 00 45 00   t...\.....rt..E.
+0010  00 3c 3c 7f 00 00 40 01 ca 84 0a 87 7e 98 ca 73   .<<...@.....~..s
+0020  20 2b 08 00 8d 13 0e 1b 00 03 6a ec 47 75 00 0c    +........j.Gu..
+0030  c5 6f 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   .o..............
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 13: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:05.840651000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:05.840651000 UTC
+    Epoch Arrival Time: 1793869685.840651000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 3.636000 milliseconds]
+    [Time delta from previous displayed frame: 3.636000 milliseconds]
+    [Time since reference or first frame: 3.374510000 seconds]
+    Frame Number: 13
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16), Dst: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+    Destination: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 202.115.32.43, Dst: 10.135.126.152
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+        1100 00.. = Differentiated Services Codepoint: Class Selector 6 (48)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x03b8 (952)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 61
+    Protocol: ICMP (1)
+    Header Checksum: 0x058c [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0x058c]
+    Source Address: 202.115.32.43
+    Destination Address: 10.135.126.152
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) reply (0)
+    Code: 0
+    Checksum: 0x9513 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 3 (0x0003)
+    Sequence Number (LE): 768 (0x0300)
+    [Request frame: 12]
+    [Response time: 3.636 ms]
+    ICMP Data: 6aec4775000cc56f08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:05.836975000 CST
+        [Timestamp from icmp data (relative): 3.676000 milliseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  d2 da e0 93 72 74 74 08 aa 99 5c 16 08 00 45 c0   ....rtt...\...E.
+0010  00 3c 03 b8 00 00 3d 01 05 8c ca 73 20 2b 0a 87   .<....=....s +..
+0020  7e 98 00 00 95 13 0e 1b 00 03 6a ec 47 75 00 0c   ~.........j.Gu..
+0030  c5 6f 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   .o..............
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 14: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:06.837949000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:06.837949000 UTC
+    Epoch Arrival Time: 1793869686.837949000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 997.298000 milliseconds]
+    [Time delta from previous displayed frame: 997.298000 milliseconds]
+    [Time since reference or first frame: 4.371808000 seconds]
+    Frame Number: 14
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: d2:da:e0:93:72:74 (d2:da:e0:93:72:74), Dst: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+    Destination: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 10.135.126.152, Dst: 202.115.32.43
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x476c (18284)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: ICMP (1)
+    Header Checksum: 0xbf97 [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0xbf97]
+    Source Address: 10.135.126.152
+    Destination Address: 202.115.32.43
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) request (8)
+    Code: 0
+    Checksum: 0x8996 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 4 (0x0004)
+    Sequence Number (LE): 1024 (0x0400)
+    [Response frame: 15]
+    ICMP Data: 6aec4776000cc8ea08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:06.837866000 CST
+        [Timestamp from icmp data (relative): 83.000 microseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  74 08 aa 99 5c 16 d2 da e0 93 72 74 08 00 45 00   t...\.....rt..E.
+0010  00 3c 47 6c 00 00 40 01 bf 97 0a 87 7e 98 ca 73   .<Gl..@.....~..s
+0020  20 2b 08 00 89 96 0e 1b 00 04 6a ec 47 76 00 0c    +........j.Gv..
+0030  c8 ea 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   ................
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+
+Frame 15: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface en0, id 0
+    Section number: 1
+    Interface id: 0 (en0)
+        Interface name: en0
+        Interface description: Wi-Fi
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Nov  5, 2026 17:08:06.842005000 CST
+    UTC Arrival Time: Nov  5, 2026 09:08:06.842005000 UTC
+    Epoch Arrival Time: 1793869686.842005000
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 4.056000 milliseconds]
+    [Time delta from previous displayed frame: 4.056000 milliseconds]
+    [Time since reference or first frame: 4.375864000 seconds]
+    Frame Number: 15
+    Frame Length: 74 bytes (592 bits)
+    Capture Length: 74 bytes (592 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:icmp:data]
+    Character encoding: ASCII (0)
+Ethernet II, Src: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16), Dst: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+    Destination: d2:da:e0:93:72:74 (d2:da:e0:93:72:74)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: RuijieNetwor_99:5c:16 (74:08:aa:99:5c:16)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 202.115.32.43, Dst: 10.135.126.152
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+        1100 00.. = Differentiated Services Codepoint: Class Selector 6 (48)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 60
+    Identification: 0x03d5 (981)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 61
+    Protocol: ICMP (1)
+    Header Checksum: 0x056f [correct]
+    [Header checksum status: Good]
+    [Calculated Checksum: 0x056f]
+    Source Address: 202.115.32.43
+    Destination Address: 10.135.126.152
+    [Stream index: 1]
+Internet Control Message Protocol
+    Type: Echo (ping) reply (0)
+    Code: 0
+    Checksum: 0x9196 [correct]
+    [Checksum Status: Good]
+    Identifier (BE): 3611 (0x0e1b)
+    Identifier (LE): 6926 (0x1b0e)
+    Sequence Number (BE): 4 (0x0004)
+    Sequence Number (LE): 1024 (0x0400)
+    [Request frame: 14]
+    [Response time: 4.056 ms]
+    ICMP Data: 6aec4776000cc8ea08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+        Timestamp from icmp data: Nov  5, 2026 17:08:06.837866000 CST
+        [Timestamp from icmp data (relative): 4.139000 milliseconds]
+        Data (24 bytes)
+            Data: 08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            [Length: 24]
+
+0000  d2 da e0 93 72 74 74 08 aa 99 5c 16 08 00 45 c0   ....rtt...\...E.
+0010  00 3c 03 d5 00 00 3d 01 05 6f ca 73 20 2b 0a 87   .<....=..o.s +..
+0020  7e 98 00 00 91 96 0e 1b 00 04 6a ec 47 76 00 0c   ~.........j.Gv..
+0030  c8 ea 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15   ................
+0040  16 17 18 19 1a 1b 1c 1d 1e 1f                     ..........
+

@@ -1,0 +1,17 @@
+$ /sbin/ping -n -c 5 -s 32 -m 1 -W 1000 202.115.32.43
+PING 202.115.32.43 (202.115.32.43): 32 data bytes
+Request timeout for icmp_seq 0
+Request timeout for icmp_seq 1
+Request timeout for icmp_seq 2
+68 bytes from 10.134.191.254: Time to live exceeded
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  c0 3c00 13d3   0 0000  01  01 3171 10.135.126.152  202.115.32.43 
+
+Request timeout for icmp_seq 3
+68 bytes from 10.134.191.254: Time to live exceeded
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  c0 3c00 7ca8   0 0000  01  01 c89b 10.135.126.152  202.115.32.43 
+
+
+--- 202.115.32.43 ping statistics ---
+5 packets transmitted, 0 packets received, 100.0% packet loss
