@@ -101,8 +101,6 @@ UDP 首部固定为 **8 字节**，由四个 16 位字段组成，后面紧跟�
 
 ![checksumudp](resources/checksumudp.png)
 
-## TCP
-
 ## 可靠数据传输原理
 
 ### 基础
@@ -236,3 +234,186 @@ SR和 GBN 一样允许发送方连续发多个包，区别在于，SR 的接收�
 > 接收窗口可以和发送窗口异步，接收到packet之后就可以向右移动继续等待接收新的packet。
 
 ![sr](resources/sr.png)
+
+![srinstance](resources/srinstance.png)
+
+#### SR Dilemma
+
+header中用来表示序号的位数是固定的，能表示的编号有限，会出现循环使用的情况。
+
+SR Dilemma：**序号循环使用后，接收方可能分不清一个包是上一轮的重传，还是下一轮的新数据。**
+
+![srdilemma](resources/srdilemma.png)
+
+## TCP
+
+### 概述
+
+TCP有以下特点：
+
+- 点对点的传输方式：从发送方 (sender) 到接收方 (receiver)
+- 可靠有序的字节流
+- 流水线机制：有拥塞控制、流量控制，设置窗户尺寸
+- 全双向流动的数据：同一连接中数据能够双向流动
+- 面向连接：通信双方在传输正式数据前先握手 (交换控制信息)，初始化发送方和接收方状态
+
+### 序列号和ACK
+
+序列号：segment中第一个字节的编号，而不是segment的编号。
+
+ACK：下一个希望接收到的字节的序列号，同时采用累计确认 (之前的segment都全部收到)。
+
+实例：
+
+1. A → B：`Seq=42, ACK=79, data='C'`，A 发出编号为 `42` 的字节 `C`，同时告诉 B：我接下来期待你的字节 `79`
+2. B → A：`Seq=79, ACK=43, data='C'`，B 用 `ACK=43` 确认收到了 A 的字节 `42`，同时把 `C` 回显给 A；回显的 `C` 属于 B 的字节流，编号是 `79`
+3. A → B：`Seq=43, ACK=80`，A 收到 B 回显的字节 `79`，于是回复 `ACK=80`；这条报文只带确认，没有应用数据，因此 A 下一次发数据仍从 `Seq=43` 开始
+
+![tcptelnet](resources/tcptelnet.png)
+
+### 可靠数据传输
+
+#### TCP超时重传
+
+设置一个合理的TCP超时重传时间间隔是很重要的。
+
+1. 先通过大量采样RTT得到一个预计的RTT：
+
+$$
+EstimatedRTT = (1 - \alpha)*EstimatedRTT + \alpha SampleRTT
+$$
+
+2. 再得到这大量采样RTT和预计RTT的大概偏离值：
+
+$$
+DevRTT = (1 - \beta) DevRTT + \beta * |SampleRTT - EstimatedRTT|
+$$
+
+3. 通过预计RTT和安全边界得到最终的超时重传时间间隔：
+
+$$
+TimeoutInterval = EstimatedRTT + 4 * DevRTT
+$$
+
+![tcpretransmmit](resources/tcpretransmit.png)
+
+#### 快速重传机制
+
+等待整个超时重传时间间隔是很长的，可以通过检查是否有多个重复的ack来快速检查是否发生了丢失现象。
+
+> 因为TCP采用的是累计确认，如果后面的多个segment到达而之前的segment丢失了，那么会发生重复ack的现象，ack停在第一个缺失字节。
+
+TCP fast retransmit：如果连续收到3个相同的ack，则重传该ack之后的数据而不必等待到超时时间间隔。
+
+![tcpfasttransmit](resources/tcpfasttransmit.png)
+
+### 流量控制
+
+**TCP 流量控制（flow control）**用来防止发送方发得太快，撑满接收方的 TCP 接收缓冲区。收到的数据先放入缓冲区，等接收方应用从 socket 读取。应用读得比数据到达得慢时，缓冲区的剩余空间就会变小。
+
+1. **接收方通告空闲空间。** 接收窗口 `rwnd` 等于接收缓冲区的总容量减去已缓存、尚未被应用读取的字节数。接收方把 `rwnd` 写进发给发送方的 TCP 报文段首部。
+2. **发送方限制在途数据。** 发送新数据时，发送方让已发出但尚未收到 ACK 的数据量（in-flight data）不超过对端通告的 `rwnd`。
+
+![flowcontrol](resources/flowcontrol.png)
+
+### 连接管理
+
+#### 建立连接
+
+在交换数据之前，sender/receiver需要握手。
+
+| 次数 | 方向            | 报文             | 含义                                                         |
+| ---- | --------------- | ---------------- | ------------------------------------------------------------ |
+| ①    | 客户端 → 服务器 | `SYN, Seq=x`     | 客户端请求建立连接，并给出自己的初始序号 `x`。               |
+| ②    | 服务器 → 客户端 | `Seq=y, ACK=x+1` | 服务器确认客户端的 `SYN`，并给出自己的初始序号 `y`。         |
+| ③    | 客户端 → 服务器 | `ACK=y+1`        | 客户端确认收到了服务器的 `SYN`。服务器收到这个确认后进入 `ESTABLISHED`。 |
+
+![tcphandshake](resources/tcphandshake.png)
+
+#### 关闭连接
+
+| 次数 | 方向            | 报文         | 含义                                             |
+| ---- | --------------- | ------------ | ------------------------------------------------ |
+| ①    | 客户端 → 服务器 | `FIN, Seq=x` | 客户端结束发送，仍可以接收服务器的数据。         |
+| ②    | 服务器 → 客户端 | `ACK=x+1`    | 服务器确认客户端的 `FIN`，自己仍可以继续发送。   |
+| ③    | 服务器 → 客户端 | `FIN, Seq=y` | 服务器也发完了，结束自己的发送方向。             |
+| ④    | 客户端 → 服务器 | `ACK=y+1`    | 客户端确认服务器的 `FIN`，随后进入 `TIME_WAIT`。 |
+
+![tcpfin](resources/tcpfin.png)
+
+### 拥塞控制
+
+#### 什么是拥塞
+
+太多发送主机在一段时间内太快地发送太多数据，导致网络无法承受。
+
+展现出的表现就是：
+
+- 丢包 lost packet (buffer overflow at routers)
+- 高延迟 long delay (queueing inrouter buffers)
+
+> 流量控制防止撑满TCP接收缓冲区，拥塞控制防止沿途网络来不及转发。
+
+TCP通过以下方法进行拥塞控制。
+
+#### AIMD
+
+第一个思想是Additive Increase, Multiplicative Decrease (AIMD)：
+
+- Additive Increase：每个RTT将`cwnd`增加1 MSS直到发生拥塞
+- Multiplicative Decrease：拥塞发生之后让`cwnd`减半
+
+> `cwnd`：发送方已经发送但是还没有收到ack的字节数。
+>
+> MSS (Maximum Segment Size)：**单个 TCP 报文段**最多能装多少字节的数据。
+
+![aimd](resources/aimd.png)
+
+#### Slow Start
+
+当连接才开始建立时，`cwnd`增长很慢，所以每个RTT将`cwnd`翻倍 (也就是每次收到ack之后)。
+
+达到的效果就是，初始速度很慢但是呈现指数型增长。
+
+![ss](resources/ss.png)
+
+#### Slow Start到线性增长的转换
+
+当`cwnd`到达上一次超时之前的`cwnd`一半是，从slow start转换到aimd。
+
+![ssthreshold](resources/ssthreshold.png)
+
+#### 对loss的响应
+
+TCP协议有TCP Tahoe和TCP Reno两种经典变体。
+
+| 丢包信号              | TCP Tahoe           | TCP Reno              |
+| --------------------- | ------------------- | --------------------- |
+| **超时**              | `cwnd` 降到 `1 MSS` | `cwnd` 降到 `1 MSS`   |
+| **收到 3 个重复 ACK** | `cwnd` 降到 `1 MSS` | `cwnd` 降到原来的一半 |
+
+### TCP性能
+
+#### 吞吐率
+
+假设发送方始终有数据可发，忽略慢启动，并把 RTT 视为固定值。令 $W$ 为发生丢包时的拥塞窗口大小，单位为字节。
+
+每次丢包后，窗口从 $W$ 减半到 $W/2$，再线性增长到 $W$。因此，一个周期内的平均窗口大小为
+
+$$
+\frac{W/2+W}{2}=\frac{3W}{4}.
+$$
+
+在这个模型里，每个 RTT 平均可发送 $3W/4$ 字节，所以平均吞吐率约为
+
+$$
+\frac{3W}{4\,RTT}\quad\text{字节/秒}.
+$$
+
+#### 公平性
+
+**TCP 公平性（fairness）**的目标是让共享同一条瓶颈链路的 $K$ 条 TCP 连接平分可用带宽。如果链路容量为 $R$，公平且充分利用链路时，每条连接的目标速率是 $R/K$​。
+
+TCP中两个竞争的链路会收敛到 $R/K$。
+
+![fairnesstcp](resources/fairnesstcp.png)
